@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharmacy Supplier Management</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main class="page">
+        <header class="page-header">
+            <div>
+                <p class="eyebrow">PHARMACY INVENTORY</p>
+                <h1>Supplier management</h1>
+                <p class="subtitle">Manage medicine supplier details and contacts.</p>
+            </div>
+        </header>
+
+        <section class="panel form-panel" aria-labelledby="form-title">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">SUPPLIER DETAILS</p>
+                    <h2 id="form-title">Supplier record</h2>
+                </div>
+            </div>
+            <form id="supplier-form">
+                <div class="form-grid">
+                    <label>
+                        Supplier ID
+                        <input id="supplierId" name="supplierId" type="number" min="1" step="1">
+                    </label>
+                    <label>
+                        Supplier name
+                        <input id="supplierName" name="supplierName" maxlength="100" required>
+                    </label>
+                    <label>
+                        Company name
+                        <input id="companyName" name="companyName" maxlength="100" required>
+                    </label>
+                    <label>
+                        Email
+                        <input id="email" name="email" type="email" maxlength="100">
+                    </label>
+                    <label>
+                        Phone
+                        <input id="phone" name="phone" type="tel" maxlength="20">
+                    </label>
+                    <label>
+                        City
+                        <input id="city" name="city" maxlength="100">
+                    </label>
+                    <label>
+                        Supplied category
+                        <input id="suppliedCategory" name="suppliedCategory" maxlength="100">
+                    </label>
+                    <label>
+                        Registration date
+                        <input id="registrationDate" name="registrationDate" type="date">
+                    </label>
+                </div>
+                <div class="button-row" aria-label="Supplier actions">
+                    <button class="button button-primary" id="add-button" type="button">Add Supplier</button>
+                    <button class="button button-primary" id="view-all-button" type="button">View All</button>
+                    <button class="button button-secondary" id="get-by-id-button" type="button">Get By ID</button>
+                    <button class="button button-primary" id="update-button" type="button">Update Supplier</button>
+                    <button class="button button-danger" id="delete-button" type="button">Delete Supplier</button>
+                    <button class="button button-secondary" id="clear-button" type="button">Clear Form</button>
+                </div>
+                <p id="message" class="message" role="status" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <section class="panel list-panel" aria-labelledby="list-title">
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">DIRECTORY</p>
+                    <h2 id="list-title">Supplier records</h2>
+                </div>
+                <span id="supplier-count" class="count">0 suppliers</span>
+            </div>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Supplier name</th>
+                            <th>Company name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>City</th>
+                            <th>Supplied category</th>
+                            <th>Registration date</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="supplier-list"></tbody>
+                </table>
+                <p id="empty-state" class="empty-state" hidden>No suppliers found. Select View All to refresh the list.</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
