@@ -1,3 +1,4 @@
+<img width="842" height="440" alt="delete 1" src="https://github.com/user-attachments/assets/97637bd2-044a-49f9-8419-1befdc4cca07" />
 <img width="882" height="437" alt="delete" src="https://github.com/user-attachments/assets/37425ef4-9fb3-4e08-aa38-6d84028b2ea6" />
 <img width="818" height="437" alt="output 2" src="https://github.com/user-attachments/assets/c6670616-bcd5-474b-8db6-975b55cbcede" />
 <img width="878" height="467" alt="get  1" src="https://github.com/user-attachments/assets/5a51002d-6dc4-43ef-a332-4a894d5b8e30" />
